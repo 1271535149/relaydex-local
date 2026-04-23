@@ -1,0 +1,4 @@
+# Copy this file to dedicated.auto.connect.properties for a private build.
+# Do not commit real pairing payloads.
+enabled=false
+pairingPayload=

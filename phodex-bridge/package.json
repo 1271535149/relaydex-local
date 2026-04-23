@@ -1,0 +1,38 @@
+{
+  "name": "relaydex",
+  "version": "1.1.4",
+  "description": "Local bridge between Codex and the Relaydex Local Android client.",
+  "private": true,
+  "main": "src/index.js",
+  "bin": {
+    "relaydex": "bin/relaydex.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/relaydex.js up",
+    "test": "node --test ./test/*.test.js"
+  },
+  "keywords": [
+    "relaydex",
+    "remodex",
+    "codex",
+    "bridge",
+    "cli"
+  ],
+  "author": "Relaydex Local contributors",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0",
+    "uuid": "^13.0.0",
+    "ws": "^8.19.0"
+  }
+}
